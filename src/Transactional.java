@@ -1,0 +1,4 @@
+public interface Transactional {
+    void deposit (double amount);
+    void  withdraw (double amount);
+        void transfer (BankAccount toAccount, double amount);}
